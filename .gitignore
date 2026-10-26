@@ -1,0 +1,84 @@
+# SynthPose project .gitignore
+# Commit source code, project documentation, and Dataset/00sequences.txt.
+# Keep raw datasets, downloaded models, and generated results out of Git.
+
+# Local data and pretrained models
+/data/
+
+# Existing team dataset area: do not add new videos, frames, or large data.
+# Keep the small KTH sequence reference and optional dataset documentation.
+/Dataset/*
+!/Dataset/00sequences.txt
+!/Dataset/README.md
+!/Dataset/.gitkeep
+
+# Outputs created outside data/ (if any)
+/work/
+/outputs/
+/results/
+/runs/
+/logs/
+/checkpoints/
+
+# Model checkpoints, binary arrays, and dataset archives anywhere
+*.task
+*.onnx
+*.tflite
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.h5
+*.hdf5
+*.pkl
+*.pickle
+*.npy
+*.npz
+*.parquet
+*.feather
+*.zip
+*.7z
+*.tar
+*.tar.gz
+*.tgz
+
+# Raw videos anywhere
+*.avi
+*.mp4
+*.mov
+*.mkv
+*.jpg
+*.webm
+
+# Python environment, build artifacts and caches
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.coverage
+htmlcov/
+build/
+dist/
+.venv/
+venv/
+env/
+
+# Local secrets and machine-specific configuration
+.env
+.env.*
+!.env.example
+
+# Editor and operating-system temporary files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+/data/
+/Dataset/

@@ -1,0 +1,4 @@
+# Use a separate Python 3.11 environment for this module.
+mediapipe>=0.10.20,<0.11
+numpy>=1.26,<3
+opencv-contrib-python>=4.8,<5
