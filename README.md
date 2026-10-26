@@ -6,8 +6,6 @@ ECE 649 Generative AI, University of Miami, Fall 2026.
 
 ## Data
 
-## Data
-
 Videos and frames are in the shared Google Drive folder: [pose_data] (https://drive.google.com/drive/u/2/folders/1FaYZGd_9NZpfNi466uWLQ--b1KJhhUOl)
 (Ask Milan for access. Requires the "Add shortcut to My Drive" step to use in Colab.)
 
