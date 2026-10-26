@@ -15,6 +15,7 @@ import argparse
 import os
 import re
 
+os.environ.setdefault("OPENCV_FFMPEG_LOGLEVEL", "-8")  # hide harmless decoder warnings
 import cv2
 
 CLASSES = {"handwaving", "handclapping", "boxing"}
@@ -79,7 +80,17 @@ def main():
         action = name.split("_")[1]
         split = split_for(person)
 
+        # Read the whole video once (KTH videos are tiny), instead of
+        # seeking frame by frame, which is slow on DivX files.
         cap = cv2.VideoCapture(video)
+        all_frames = []
+        while True:
+            ok, frame = cap.read()
+            if not ok:
+                break
+            all_frames.append(frame)
+        cap.release()
+
         for r, (start, end) in enumerate(reps):
             frames = pick_frames(start, end, args.mode)
             if args.mode == "image":
@@ -89,17 +100,17 @@ def main():
             os.makedirs(folder, exist_ok=True)
 
             for i, fno in enumerate(frames):
-                cap.set(cv2.CAP_PROP_POS_FRAMES, fno - 1)  # OpenCV counts from 0
-                ok, frame = cap.read()
-                if not ok:
+                idx = min(fno - 1, len(all_frames) - 1)  # file counts from 1
+                if idx < 0:
                     continue
+                frame = all_frames[idx]
                 if args.mode == "image":
                     fname = f"{name}_r{r}.jpg"
                 else:
                     fname = f"{i:02d}.jpg"
                 cv2.imwrite(os.path.join(folder, fname), frame)
                 saved += 1
-        cap.release()
+        print(f"done {name}", flush=True)
 
     print(f"Saved {saved} frames from {len(seqs) - len(missing)} videos.")
     if missing:
