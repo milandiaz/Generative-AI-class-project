@@ -1,0 +1,9 @@
+# Install the appropriate CUDA PyTorch wheel separately first.
+transformers==4.57.3
+huggingface-hub>=0.34.0,<1.0
+safetensors>=0.4.5
+numpy>=1.26,<3.0
+Pillow>=10.0
+scikit-learn>=1.4,<2.0
+matplotlib>=3.8
+Tqdm>=4.66
