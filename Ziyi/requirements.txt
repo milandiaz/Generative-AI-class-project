@@ -1,0 +1,4 @@
+# Install platform-appropriate PyTorch and torchvision separately.
+# Separate module environments are recommended; see README.md.
+-r Code/pose_extraction/requirements.txt
+-r Code/videomae_baseline/requirements_train.txt

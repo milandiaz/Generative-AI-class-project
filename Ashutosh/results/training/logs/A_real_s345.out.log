@@ -1,0 +1,11 @@
+
+=== A_real_s345: 562 real + 0 synthetic clips, 400 updates ===
+  step   50  loss 0.439  val acc 0.707
+  step  100  loss 0.649  val acc 0.867
+  step  150  loss 0.087  val acc 0.873
+  step  200  loss 0.014  val acc 0.840
+  step  250  loss 0.008  val acc 0.853
+  step  300  loss 0.017  val acc 0.867
+  step  350  loss 0.007  val acc 0.867
+  step  400  loss 0.005  val acc 0.867
+  best val 0.873 @ step 150  ->  TEST acc 0.900

@@ -1,0 +1,11 @@
+
+=== C_gen_s2: 562 real + 218 synthetic clips, 400 updates ===
+  step   50  loss 0.561  val acc 0.720
+  step  100  loss 0.857  val acc 0.767
+  step  150  loss 0.750  val acc 0.853
+  step  200  loss 0.692  val acc 0.800
+  step  250  loss 0.327  val acc 0.840
+  step  300  loss 0.135  val acc 0.760
+  step  350  loss 0.104  val acc 0.833
+  step  400  loss 0.183  val acc 0.827
+  best val 0.853 @ step 150  ->  TEST acc 0.783

@@ -1,0 +1,11 @@
+
+=== B_conv_s0: 562 real + 0 synthetic clips, 400 updates ===
+  step   50  loss 0.548  val acc 0.640
+  step  100  loss 0.565  val acc 0.687
+  step  150  loss 0.546  val acc 0.840
+  step  200  loss 0.118  val acc 0.760
+  step  250  loss 0.237  val acc 0.867
+  step  300  loss 0.543  val acc 0.893
+  step  350  loss 1.049  val acc 0.867
+  step  400  loss 0.254  val acc 0.867
+  best val 0.893 @ step 300  ->  TEST acc 0.922

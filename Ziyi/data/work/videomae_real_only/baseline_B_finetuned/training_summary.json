@@ -1,0 +1,10 @@
+{
+  "mode": "B",
+  "smoke_test": false,
+  "epochs_finished": 6,
+  "best_epoch": 2,
+  "best_val_macro_f1": 0.9006709420064141,
+  "best_val_accuracy": 0.9010416666666666,
+  "best_checkpoint": "/media/zee/Data/projects/Generative-AI-class-project/data/work/videomae_real_only/baseline_B_finetuned/best_model",
+  "test_evaluated": false
+}

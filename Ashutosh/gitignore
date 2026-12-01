@@ -1,0 +1,8 @@
+# Ashutosh/ — files that should not go to GitHub
+data/
+.venv/
+__pycache__/
+*.pyc
+results/outputs/models/
+results/outputs/clips/
+*.pt

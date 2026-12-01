@@ -1,0 +1,64 @@
+{
+  "num_clips": 432,
+  "accuracy": 0.7800925925925926,
+  "macro_f1": 0.7808933794132685,
+  "confusion_matrix_labels": [
+    "walking",
+    "jogging",
+    "running"
+  ],
+  "confusion_matrix": [
+    [
+      119,
+      24,
+      1
+    ],
+    [
+      8,
+      123,
+      13
+    ],
+    [
+      11,
+      38,
+      95
+    ]
+  ],
+  "classification_report": {
+    "walking": {
+      "precision": 0.8623188405797102,
+      "recall": 0.8263888888888888,
+      "f1-score": 0.8439716312056738,
+      "support": 144.0
+    },
+    "jogging": {
+      "precision": 0.6648648648648648,
+      "recall": 0.8541666666666666,
+      "f1-score": 0.7477203647416414,
+      "support": 144.0
+    },
+    "running": {
+      "precision": 0.8715596330275229,
+      "recall": 0.6597222222222222,
+      "f1-score": 0.7509881422924901,
+      "support": 144.0
+    },
+    "accuracy": 0.7800925925925926,
+    "macro avg": {
+      "precision": 0.7995811128240327,
+      "recall": 0.7800925925925926,
+      "f1-score": 0.7808933794132685,
+      "support": 432.0
+    },
+    "weighted avg": {
+      "precision": 0.7995811128240327,
+      "recall": 0.7800925925925926,
+      "f1-score": 0.7808933794132684,
+      "support": 432.0
+    }
+  },
+  "mode": "A",
+  "split": "test",
+  "model_path": "/media/zee/Data/projects/Generative-AI-class-project/data/work/videomae_real_only/baseline_A_frozen/best_model",
+  "selected_by_validation": true
+}

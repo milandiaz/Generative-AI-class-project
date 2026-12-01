@@ -1,0 +1,25 @@
+{
+  "per_class": {
+    "jogging": {
+      "dtw_max": 0.9913290528690113,
+      "clip_min": 0.017629291862249378,
+      "real_clip_mean": 0.054716506507247686,
+      "real_pair_dtw_median": 0.9913290528690113
+    },
+    "running": {
+      "dtw_max": 1.4193432368338108,
+      "clip_min": 0.01552504301071167,
+      "real_clip_mean": 0.05182719894564978,
+      "real_pair_dtw_median": 1.4193432368338108
+    },
+    "walking": {
+      "dtw_max": 0.9630502551380131,
+      "clip_min": 0.017745166271924972,
+      "real_clip_mean": 0.056040056563656904,
+      "real_pair_dtw_median": 0.9630502551380131
+    }
+  },
+  "flow_spike_max": 6.545726342201227,
+  "flicker_max": 6.062287499999998,
+  "min_pose_rate": 0.5
+}

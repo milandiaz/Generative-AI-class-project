@@ -1,0 +1,3 @@
+baseline,method,num_clips,accuracy,macro_f1
+A,Frozen backbone,432,0.7800925925925926,0.7808933794132685
+B,Full fine-tuning,432,0.8078703703703703,0.8078904033052504

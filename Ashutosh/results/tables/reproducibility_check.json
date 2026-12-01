@@ -1,0 +1,14 @@
+{
+  "clips": 942,
+  "manifest_identical": true,
+  "pose_files_identical": 562,
+  "pose_files_total": 562,
+  "regenerated_clip": {
+    "syn_id": "animatediff_0000_person06_jogging_d2_w3",
+    "same_source_prompt_seed": true,
+    "bit_identical": true,
+    "mean_abs_grey_difference": 0.0,
+    "seconds": 19.0,
+    "peak_vram_gb": 7.52
+  }
+}

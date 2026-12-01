@@ -1,0 +1,13 @@
+condition,scenario,acc,clips_per_seed
+A_real,d1,0.9321,54
+A_real,d2,0.9222,60
+A_real,d3,0.8526,52
+A_real,d4,0.9635,64
+B_conv,d1,0.9506,54
+B_conv,d2,0.9222,60
+B_conv,d3,0.9231,52
+B_conv,d4,0.9427,64
+C_gen,d1,0.9012,54
+C_gen,d2,0.8778,60
+C_gen,d3,0.8526,52
+C_gen,d4,0.9167,64

@@ -1,0 +1,9 @@
+{
+  "version": "1.0.0",
+  "stage": "all",
+  "pose_root": "/media/zee/Data/projects/Generative-AI-class-project/data/preprocessing/animatediff_mediapipe_full_v1",
+  "videos_root": "/media/zee/Data/projects/Generative-AI-class-project/data/synthetic/animatediff_v1/videos",
+  "visibility_threshold": 0.5,
+  "smoke_per_action": 3,
+  "top_n": 20
+}

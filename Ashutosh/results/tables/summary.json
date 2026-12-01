@@ -1,0 +1,594 @@
+{
+  "run": {
+    "first_clip": "2026-10-24 16:39:25",
+    "last_clip": "2026-10-24 20:02:52"
+  },
+  "data": {
+    "clips": 942,
+    "people": 25,
+    "train_clips": 562,
+    "val_clips": 150,
+    "test_clips": 230,
+    "train_people": 15,
+    "sources_in_train": 300
+  },
+  "pose": {
+    "mean_rate": 0.8008105970739422,
+    "eligible": 397,
+    "eligible_limit": 0.75,
+    "every_frame": 200,
+    "no_frame": 23,
+    "source_rate_mean": 0.9246296296296297,
+    "source_rate_min": 0.7777777777777778
+  },
+  "generation": {
+    "clips": 300,
+    "unique_sources": 300,
+    "unique_prompts": 281,
+    "unique_seeds": 300,
+    "mean_seconds": 21.247966666666663,
+    "median_seconds": 18.95,
+    "p95_seconds": 37.85000000000001,
+    "total_hours": 1.7706638888888888,
+    "peak_vram_gb": 7.52,
+    "actors": 8,
+    "backgrounds": 12,
+    "lighting": 6,
+    "combinations_per_class": 576,
+    "revisions": {
+      "base_model": "6522cf856b8c8e14638a0aaa7bd89b1b098aed17",
+      "motion_adapter": "3d4d00fc113225e1040f4d3bec504b6ec750c10c",
+      "controlnet": "9ae9f970358db89e211b87c915f9535c6686d5ba"
+    }
+  },
+  "preservation": {
+    "redetection_rate": 0.9360833333333333,
+    "redetected_every_frame": 192,
+    "pose_pass": 0.7966666666666666,
+    "pose_pass_count": 239,
+    "pck_position": 0.9094476666666667,
+    "control_position": 0.11753466666666668,
+    "gain_position": 0.791913,
+    "gain_position_ci": [
+      0.7711685347015338,
+      0.813255512928849
+    ],
+    "pck_aligned": 0.915194,
+    "control_aligned": 0.748383,
+    "gain_aligned": 0.16681100000000001,
+    "gain_aligned_ci": [
+      0.15175669889686338,
+      0.18363021058511958
+    ],
+    "pck_position_strict": 0.7985896666666668,
+    "control_position_strict": 0.040314666666666665,
+    "pck_aligned_strict": 0.8061733333333333,
+    "control_aligned_strict": 0.4524483333333334,
+    "gain_aligned_strict": 0.353725,
+    "gain_aligned_strict_ci": [
+      0.33890217296404984,
+      0.36876137137158377
+    ],
+    "beats_control_aligned_strict": 0.9766666666666667,
+    "clips_scored": 300,
+    "median_hip_error_torsos": 0.08565,
+    "pose_fail": 61,
+    "pose_fail_not_found": 7,
+    "pose_fail_dtw": 54,
+    "colour_detection_rate": 0.9715066666666666,
+    "colour_pose_pass": 0.89,
+    "colour_pose_pass_count": 267,
+    "fail_grey_pass_colour": 35,
+    "pass_grey_fail_colour": 7,
+    "fail_both": 26,
+    "grey_colour_mcnemar_p": 1.5097200957825409e-05
+  },
+  "quality_check": {
+    "accepted": 218,
+    "accepted_share": 0.7266666666666667,
+    "rejected": 82,
+    "pass_flow": 0.9766666666666667,
+    "pass_clip": 0.94,
+    "rejected_pose_only": 58,
+    "rejected_flow_only": 6,
+    "rejected_clip_only": 14,
+    "rejected_two_or_more": 4,
+    "accepted_by_class": {
+      "jogging": 81,
+      "running": 66,
+      "walking": 71
+    }
+  },
+  "appearance": {
+    "lighting_chi2_p": 0.9698232712482723,
+    "background_chi2_p": 0.012123060839849419,
+    "actor_chi2_p": 0.026284378963501154,
+    "brightness_pass": 75.84575583485878,
+    "brightness_fail": 63.52840766948429,
+    "brightness_mannwhitney_p": 0.0008024512691814707,
+    "lighting": [
+      {
+        "value": "at night under street lights",
+        "clips": 51,
+        "brightness": 44.342359260110285,
+        "redetection_rate": 0.9498235294117647,
+        "pose_pass": 0.8235294117647058,
+        "pose_pass_low": 0.6974559482722196,
+        "pose_pass_high": 0.9042770427419009,
+        "colour_pose_pass": 0.9215686274509803,
+        "accepted": 0.7843137254901961,
+        "pck_aligned": 0.9477450980392156
+      },
+      {
+        "value": "harsh fluorescent light",
+        "clips": 50,
+        "brightness": 82.22705670572917,
+        "redetection_rate": 0.94256,
+        "pose_pass": 0.82,
+        "pose_pass_low": 0.6920368054529739,
+        "pose_pass_high": 0.902299172675462,
+        "colour_pose_pass": 0.9,
+        "accepted": 0.68,
+        "pck_aligned": 0.92435
+      },
+      {
+        "value": "overcast day",
+        "clips": 47,
+        "brightness": 80.84599491633422,
+        "redetection_rate": 0.9561276595744681,
+        "pose_pass": 0.8085106382978723,
+        "pose_pass_low": 0.674557199356223,
+        "pose_pass_high": 0.8958418439468988,
+        "colour_pose_pass": 0.9148936170212766,
+        "accepted": 0.7872340425531915,
+        "pck_aligned": 0.9495851063829787
+      },
+      {
+        "value": "dim indoor lighting",
+        "clips": 52,
+        "brightness": 62.47778483072917,
+        "redetection_rate": 0.9435384615384614,
+        "pose_pass": 0.7884615384615384,
+        "pose_pass_low": 0.659676348640899,
+        "pose_pass_high": 0.877557541505515,
+        "colour_pose_pass": 0.8076923076923077,
+        "accepted": 0.7307692307692307,
+        "pck_aligned": 0.9395096153846155
+      },
+      {
+        "value": "bright midday sun",
+        "clips": 53,
+        "brightness": 96.5414846206761,
+        "redetection_rate": 0.9434528301886792,
+        "pose_pass": 0.7735849056603774,
+        "pose_pass_low": 0.6447347199775757,
+        "pose_pass_high": 0.8654550002273447,
+        "colour_pose_pass": 0.9056603773584906,
+        "accepted": 0.660377358490566,
+        "pck_aligned": 0.8902622641509434
+      },
+      {
+        "value": "golden hour sunset light",
+        "clips": 47,
+        "brightness": 73.70744888630318,
+        "redetection_rate": 0.8776808510638299,
+        "pose_pass": 0.7659574468085106,
+        "pose_pass_low": 0.6277546774315923,
+        "pose_pass_high": 0.8639686357607541,
+        "colour_pose_pass": 0.8936170212765957,
+        "accepted": 0.723404255319149,
+        "pck_aligned": 0.8369531914893616
+      }
+    ],
+    "background": [
+      {
+        "value": "in an empty parking lot",
+        "clips": 20,
+        "brightness": 76.25742122395835,
+        "redetection_rate": 0.9531000000000001,
+        "pose_pass": 0.95,
+        "pose_pass_low": 0.7638641064874331,
+        "pose_pass_high": 0.9911187805671268,
+        "colour_pose_pass": 1.0,
+        "accepted": 0.85,
+        "pck_aligned": 0.9541150000000002
+      },
+      {
+        "value": "in a desert",
+        "clips": 20,
+        "brightness": 71.14261035156252,
+        "redetection_rate": 0.9843999999999999,
+        "pose_pass": 0.9,
+        "pose_pass_low": 0.6989617935882066,
+        "pose_pass_high": 0.9721341060158468,
+        "colour_pose_pass": 0.85,
+        "accepted": 0.85,
+        "pck_aligned": 0.9523999999999999
+      },
+      {
+        "value": "on a red running track",
+        "clips": 28,
+        "brightness": 60.44457938058036,
+        "redetection_rate": 0.9754642857142857,
+        "pose_pass": 0.8928571428571429,
+        "pose_pass_low": 0.7280377463234293,
+        "pose_pass_high": 0.9628823079452005,
+        "colour_pose_pass": 0.8928571428571429,
+        "accepted": 0.8214285714285714,
+        "pck_aligned": 0.9428678571428571
+      },
+      {
+        "value": "in an indoor gym",
+        "clips": 25,
+        "brightness": 82.53172968749999,
+        "redetection_rate": 0.9551599999999999,
+        "pose_pass": 0.88,
+        "pose_pass_low": 0.7004380781662651,
+        "pose_pass_high": 0.9583325864293191,
+        "colour_pose_pass": 0.96,
+        "accepted": 0.72,
+        "pck_aligned": 0.9380240000000001
+      },
+      {
+        "value": "in a snowy field",
+        "clips": 29,
+        "brightness": 104.11578484195402,
+        "redetection_rate": 0.9590689655172413,
+        "pose_pass": 0.8620689655172413,
+        "pose_pass_low": 0.6944064228730067,
+        "pose_pass_high": 0.9450264914795217,
+        "colour_pose_pass": 0.9310344827586207,
+        "accepted": 0.8275862068965517,
+        "pck_aligned": 0.9549724137931035
+      },
+      {
+        "value": "on a sandy beach",
+        "clips": 21,
+        "brightness": 105.3787966579861,
+        "redetection_rate": 0.9821904761904761,
+        "pose_pass": 0.8571428571428571,
+        "pose_pass_low": 0.6536350585077049,
+        "pose_pass_high": 0.950190782017865,
+        "colour_pose_pass": 0.8571428571428571,
+        "accepted": 0.8095238095238095,
+        "pck_aligned": 0.9312619047619047
+      },
+      {
+        "value": "in a city park",
+        "clips": 35,
+        "brightness": 68.82275148809525,
+        "redetection_rate": 0.9357714285714285,
+        "pose_pass": 0.8,
+        "pose_pass_low": 0.6410806339053748,
+        "pose_pass_high": 0.899576805540992,
+        "colour_pose_pass": 0.9142857142857143,
+        "accepted": 0.8,
+        "pck_aligned": 0.9311514285714285
+      },
+      {
+        "value": "in a shopping mall",
+        "clips": 24,
+        "brightness": 76.70139499240452,
+        "redetection_rate": 0.9453333333333332,
+        "pose_pass": 0.7916666666666666,
+        "pose_pass_low": 0.5952915551476452,
+        "pose_pass_high": 0.9075531089521192,
+        "colour_pose_pass": 0.875,
+        "accepted": 0.5416666666666666,
+        "pck_aligned": 0.9353416666666666
+      },
+      {
+        "value": "on a college campus",
+        "clips": 25,
+        "brightness": 77.96351263020833,
+        "redetection_rate": 0.92252,
+        "pose_pass": 0.72,
+        "pose_pass_low": 0.5242302810344169,
+        "pose_pass_high": 0.8571632616261843,
+        "colour_pose_pass": 0.88,
+        "accepted": 0.68,
+        "pck_aligned": 0.9446439999999999
+      },
+      {
+        "value": "on a busy city street",
+        "clips": 25,
+        "brightness": 55.66047799479167,
+        "redetection_rate": 0.9400800000000001,
+        "pose_pass": 0.72,
+        "pose_pass_low": 0.5242302810344169,
+        "pose_pass_high": 0.8571632616261843,
+        "colour_pose_pass": 0.72,
+        "accepted": 0.72,
+        "pck_aligned": 0.9200880000000001
+      },
+      {
+        "value": "in a warehouse",
+        "clips": 24,
+        "brightness": 57.16765421549479,
+        "redetection_rate": 0.9219583333333333,
+        "pose_pass": 0.7083333333333334,
+        "pose_pass_low": 0.508319363412903,
+        "pose_pass_high": 0.8508553966583573,
+        "colour_pose_pass": 0.9583333333333334,
+        "accepted": 0.5833333333333334,
+        "pck_aligned": 0.8879166666666668
+      },
+      {
+        "value": "on a forest trail",
+        "clips": 24,
+        "brightness": 46.002528211805554,
+        "redetection_rate": 0.7629999999999999,
+        "pose_pass": 0.5,
+        "pose_pass_low": 0.31427131627763083,
+        "pose_pass_high": 0.6857286837223692,
+        "colour_pose_pass": 0.8333333333333334,
+        "accepted": 0.5,
+        "pck_aligned": 0.6816458333333334
+      }
+    ],
+    "actor": [
+      {
+        "value": "a man in a white t-shirt and jeans",
+        "clips": 30,
+        "brightness": 87.0875021701389,
+        "redetection_rate": 0.9541666666666667,
+        "pose_pass": 0.9333333333333333,
+        "pose_pass_low": 0.7867618227892791,
+        "pose_pass_high": 0.9815233646723066,
+        "colour_pose_pass": 0.9666666666666667,
+        "accepted": 0.8666666666666667,
+        "pck_aligned": 0.9371833333333334
+      },
+      {
+        "value": "a young woman in a red jacket",
+        "clips": 36,
+        "brightness": 60.86606716579862,
+        "redetection_rate": 0.9549722222222221,
+        "pose_pass": 0.8888888888888888,
+        "pose_pass_low": 0.7468487098496367,
+        "pose_pass_high": 0.9559343109125816,
+        "colour_pose_pass": 1.0,
+        "accepted": 0.7777777777777778,
+        "pck_aligned": 0.9309444444444446
+      },
+      {
+        "value": "a man in a blue tracksuit",
+        "clips": 35,
+        "brightness": 70.45364229910716,
+        "redetection_rate": 0.9428857142857144,
+        "pose_pass": 0.8285714285714286,
+        "pose_pass_low": 0.6731739236041119,
+        "pose_pass_high": 0.9189747005514328,
+        "colour_pose_pass": 0.9142857142857143,
+        "accepted": 0.7428571428571429,
+        "pck_aligned": 0.9423457142857143
+      },
+      {
+        "value": "a woman in a yellow dress",
+        "clips": 46,
+        "brightness": 87.5783602949502,
+        "redetection_rate": 0.9470434782608694,
+        "pose_pass": 0.8260869565217391,
+        "pose_pass_low": 0.6927636765607748,
+        "pose_pass_high": 0.9091431643111074,
+        "colour_pose_pass": 0.9565217391304348,
+        "accepted": 0.8043478260869565,
+        "pck_aligned": 0.9136804347826086
+      },
+      {
+        "value": "a man in a business suit",
+        "clips": 47,
+        "brightness": 70.28994445367907,
+        "redetection_rate": 0.8830425531914892,
+        "pose_pass": 0.8085106382978723,
+        "pose_pass_low": 0.674557199356223,
+        "pose_pass_high": 0.8958418439468988,
+        "colour_pose_pass": 0.9148936170212766,
+        "accepted": 0.723404255319149,
+        "pck_aligned": 0.8756276595744681
+      },
+      {
+        "value": "an elderly man in a grey sweater",
+        "clips": 31,
+        "brightness": 69.41527385752688,
+        "redetection_rate": 0.937516129032258,
+        "pose_pass": 0.8064516129032258,
+        "pose_pass_low": 0.6371939644454013,
+        "pose_pass_high": 0.9081311641365236,
+        "colour_pose_pass": 0.9032258064516129,
+        "accepted": 0.7096774193548387,
+        "pck_aligned": 0.940732258064516
+      },
+      {
+        "value": "a teenager in a black hoodie",
+        "clips": 41,
+        "brightness": 64.31159155868903,
+        "redetection_rate": 0.9115853658536586,
+        "pose_pass": 0.6829268292682927,
+        "pose_pass_low": 0.5301551434425414,
+        "pose_pass_high": 0.8043556679468827,
+        "colour_pose_pass": 0.6829268292682927,
+        "accepted": 0.6097560975609756,
+        "pck_aligned": 0.9075146341463415
+      },
+      {
+        "value": "a woman in black sportswear",
+        "clips": 34,
+        "brightness": 76.81784830729168,
+        "redetection_rate": 0.9798529411764705,
+        "pose_pass": 0.6176470588235294,
+        "pose_pass_low": 0.4504071999938267,
+        "pose_pass_high": 0.7610003514839122,
+        "colour_pose_pass": 0.7941176470588235,
+        "accepted": 0.5882352941176471,
+        "pck_aligned": 0.8938823529411766
+      }
+    ]
+  },
+  "pose_by_class": [
+    {
+      "action": "walking",
+      "training_clips": 232,
+      "mean_rate": 0.8565613026819924,
+      "median_rate": 1.0,
+      "every_frame": 130,
+      "no_frame": 11,
+      "eligible": 187,
+      "sources_used": 100
+    },
+    {
+      "action": "jogging",
+      "training_clips": 128,
+      "mean_rate": 0.8294270833333334,
+      "median_rate": 0.9444444444444444,
+      "every_frame": 48,
+      "no_frame": 6,
+      "eligible": 103,
+      "sources_used": 100
+    },
+    {
+      "action": "running",
+      "training_clips": 202,
+      "mean_rate": 0.7186468646864685,
+      "median_rate": 0.7777777777777778,
+      "every_frame": 22,
+      "no_frame": 6,
+      "eligible": 107,
+      "sources_used": 100
+    },
+    {
+      "action": "all",
+      "training_clips": 562,
+      "mean_rate": 0.8008105970739422,
+      "median_rate": 0.8888888888888888,
+      "every_frame": 200,
+      "no_frame": 23,
+      "eligible": 397,
+      "sources_used": 300
+    }
+  ],
+  "pose_by_scenario": [
+    {
+      "scenario": "d1",
+      "training_clips": 127,
+      "mean_rate": 0.8604549431321085
+    },
+    {
+      "scenario": "d2",
+      "training_clips": 148,
+      "mean_rate": 0.831081081081081
+    },
+    {
+      "scenario": "d3",
+      "training_clips": 135,
+      "mean_rate": 0.7888888888888889
+    },
+    {
+      "scenario": "d4",
+      "training_clips": 152,
+      "mean_rate": 0.7320906432748537
+    }
+  ],
+  "preservation_by_class": [
+    {
+      "action": "walking",
+      "clips": 100,
+      "redetection_rate": 0.95875,
+      "median_dtw": 0.7783,
+      "dtw_limit": 0.9630502551380131,
+      "pose_pass": 0.73,
+      "colour_pose_pass": 0.87,
+      "pck_position": 0.91294,
+      "control_position": 0.103171,
+      "pck_aligned": 0.918023,
+      "control_aligned": 0.791556,
+      "pck_position_strict": 0.820767,
+      "control_position_strict": 0.03494599999999999,
+      "pck_aligned_strict": 0.8295759999999999,
+      "control_aligned_strict": 0.492919,
+      "hip_error_torsos": 0.08349999999999999
+    },
+    {
+      "action": "jogging",
+      "clips": 100,
+      "redetection_rate": 0.95381,
+      "median_dtw": 0.7039,
+      "dtw_limit": 0.9913290528690113,
+      "pose_pass": 0.85,
+      "colour_pose_pass": 0.93,
+      "pck_position": 0.9403590000000002,
+      "control_position": 0.162845,
+      "pck_aligned": 0.9403110000000001,
+      "control_aligned": 0.792694,
+      "pck_position_strict": 0.8496740000000002,
+      "control_position_strict": 0.05859,
+      "pck_aligned_strict": 0.853167,
+      "control_aligned_strict": 0.49750099999999997,
+      "hip_error_torsos": 0.0799
+    },
+    {
+      "action": "running",
+      "clips": 100,
+      "redetection_rate": 0.8956899999999999,
+      "median_dtw": 0.9876,
+      "dtw_limit": 1.4193432368338108,
+      "pose_pass": 0.81,
+      "colour_pose_pass": 0.87,
+      "pck_position": 0.875044,
+      "control_position": 0.086588,
+      "pck_aligned": 0.8872480000000001,
+      "control_aligned": 0.6608989999999999,
+      "pck_position_strict": 0.7253279999999998,
+      "control_position_strict": 0.027408,
+      "pck_aligned_strict": 0.7357769999999998,
+      "control_aligned_strict": 0.36692499999999995,
+      "hip_error_torsos": 0.09605
+    },
+    {
+      "action": "all",
+      "clips": 300,
+      "redetection_rate": 0.9360833333333333,
+      "median_dtw": 0.8245,
+      "dtw_limit": NaN,
+      "pose_pass": 0.7966666666666666,
+      "colour_pose_pass": 0.89,
+      "pck_position": 0.9094476666666667,
+      "control_position": 0.11753466666666668,
+      "pck_aligned": 0.915194,
+      "control_aligned": 0.748383,
+      "pck_position_strict": 0.7985896666666668,
+      "control_position_strict": 0.040314666666666665,
+      "pck_aligned_strict": 0.8061733333333333,
+      "control_aligned_strict": 0.4524483333333334,
+      "hip_error_torsos": 0.08565
+    }
+  ],
+  "examples": {
+    "walking": {
+      "syn_id": "animatediff_0295_person14_walking_d4_w1",
+      "source": "person14_walking_d4_w1",
+      "prompt": "full body photo of a man in a blue tracksuit walking in a warehouse, dim indoor lighting, realistic, sharp focus"
+    },
+    "jogging": {
+      "syn_id": "animatediff_0054_person13_jogging_d2_w0",
+      "source": "person13_jogging_d2_w0",
+      "prompt": "full body photo of a woman in a yellow dress jogging slowly in a shopping mall, dim indoor lighting, realistic, sharp focus"
+    },
+    "running": {
+      "syn_id": "animatediff_0165_person04_running_d4_w2",
+      "source": "person04_running_d4_w2",
+      "prompt": "full body photo of a woman in a yellow dress running fast on a busy city street, bright midday sun, realistic, sharp focus"
+    }
+  },
+  "same_pose_demo": {
+    "clips": 12,
+    "mean_pck_aligned": 0.9690333333333334,
+    "mean_pck_position": 0.9657416666666668,
+    "mean_detection_rate": 1.0,
+    "sources": {
+      "jogging": "person11_jogging_d3_w0",
+      "running": "person06_running_d2_w3",
+      "walking": "person06_walking_d1_w1"
+    }
+  }
+}

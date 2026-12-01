@@ -1,0 +1,86 @@
+{
+  "classes": [
+    "jogging",
+    "running",
+    "walking"
+  ],
+  "folder_video_counts": {
+    "boxing": 1,
+    "handwaving": 1,
+    "jogging": 53,
+    "running": 100,
+    "walking": 98
+  },
+  "videos_used": 241,
+  "clips": 942,
+  "persons_per_split": {
+    "train": [
+      "p04",
+      "p06",
+      "p07",
+      "p08",
+      "p09",
+      "p10",
+      "p11",
+      "p13",
+      "p14",
+      "p15",
+      "p18",
+      "p19",
+      "p20",
+      "p21",
+      "p23"
+    ],
+    "val": [
+      "p01",
+      "p02",
+      "p17",
+      "p24"
+    ],
+    "test": [
+      "p03",
+      "p05",
+      "p12",
+      "p16",
+      "p22",
+      "p25"
+    ]
+  },
+  "video_seconds": {
+    "jogging": {
+      "mean": 17.0,
+      "min": 12.1,
+      "max": 26.4
+    },
+    "running": {
+      "mean": 15.6,
+      "min": 8.2,
+      "max": 59.7
+    },
+    "walking": {
+      "mean": 26.2,
+      "min": 15.8,
+      "max": 44.8
+    }
+  },
+  "scenario_clips": {
+    "test": {
+      "d1": 54,
+      "d2": 60,
+      "d3": 52,
+      "d4": 64
+    },
+    "train": {
+      "d1": 127,
+      "d2": 148,
+      "d3": 135,
+      "d4": 152
+    },
+    "val": {
+      "d1": 35,
+      "d2": 40,
+      "d3": 35,
+      "d4": 40
+    }
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "planned_seeds": {
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "models": {
+      "A_real": {
+        "mean": 0.9203,
+        "median": 0.9217,
+        "sd": 0.0025,
+        "lowest": 0.9174,
+        "highest": 0.9217,
+        "interval": [
+          0.8478,
+          0.9759
+        ]
+      },
+      "B_conv": {
+        "mean": 0.9348,
+        "median": 0.9348,
+        "sd": 0.013,
+        "lowest": 0.9217,
+        "highest": 0.9478,
+        "interval": [
+          0.8622,
+          0.9894
+        ]
+      },
+      "C_gen": {
+        "mean": 0.8884,
+        "median": 0.9304,
+        "sd": 0.0923,
+        "lowest": 0.7826,
+        "highest": 0.9522,
+        "interval": [
+          0.772,
+          0.9747
+        ]
+      }
+    },
+    "differences": {
+      "C_gen - B_conv": {
+        "mean": -0.0456,
+        "interval": [
+          -0.1397,
+          0.0324
+        ],
+        "excludes_zero": false,
+        "seeds_where_first_is_higher": 2,
+        "seeds_where_first_is_lower": 1,
+        "seeds": 3
+      },
+      "C_gen - A_real": {
+        "mean": -0.031,
+        "interval": [
+          -0.1294,
+          0.0464
+        ],
+        "excludes_zero": false,
+        "seeds_where_first_is_higher": 2,
+        "seeds_where_first_is_lower": 1,
+        "seeds": 3
+      },
+      "B_conv - A_real": {
+        "mean": 0.0146,
+        "interval": [
+          -0.012,
+          0.0398
+        ],
+        "excludes_zero": false,
+        "seeds_where_first_is_higher": 3,
+        "seeds_where_first_is_lower": 0,
+        "seeds": 3
+      }
+    }
+  }
+}

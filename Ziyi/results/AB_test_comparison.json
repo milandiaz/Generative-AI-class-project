@@ -1,0 +1,19 @@
+{
+  "A": {
+    "baseline": "A",
+    "method": "Frozen backbone",
+    "num_clips": 432,
+    "accuracy": 0.7800925925925926,
+    "macro_f1": 0.7808933794132685
+  },
+  "B": {
+    "baseline": "B",
+    "method": "Full fine-tuning",
+    "num_clips": 432,
+    "accuracy": 0.8078703703703703,
+    "macro_f1": 0.8078904033052504
+  },
+  "B_minus_A_accuracy": 0.02777777777777779,
+  "B_minus_A_macro_f1": 0.026997023891981886,
+  "same_test_split": true
+}

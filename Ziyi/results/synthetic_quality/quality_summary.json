@@ -1,0 +1,47 @@
+{
+  "stage": "all",
+  "num_processed": 240,
+  "num_failed": 0,
+  "priority_counts": {
+    "high": 12,
+    "low": 97,
+    "medium": 131
+  },
+  "by_action": {
+    "jogging": 100,
+    "running": 88,
+    "walking": 52
+  },
+  "by_source_split": {
+    "test": 109,
+    "train": 80,
+    "val": 51
+  },
+  "mean_pose_detection_rate": 0.9299479166666667,
+  "mean_leg_keypoint_coverage": 0.8799479166666667,
+  "input_audit": {
+    "npz_count": 240,
+    "mp4_count": 240,
+    "missing_npz_for_mp4": [],
+    "missing_original_video_for_npz": 0,
+    "missing_overlay_videos": 0,
+    "by_action": {
+      "jogging": 100,
+      "running": 88,
+      "walking": 52
+    },
+    "by_source_split": {
+      "test": 109,
+      "train": 80,
+      "val": 51
+    },
+    "note": "A source_split is inferred from the KTH person mapping used in the earlier pose-extraction run."
+  },
+  "scope": "pose detection, leg visibility, adjacent-frame pose motion, approximate limb proportion stability",
+  "limitations": [
+    "Review priorities are heuristic, not pass/fail decisions.",
+    "Does not identify correct action class or compare to source conditioning poses.",
+    "No visual texture/background flicker or anatomical realism judgment.",
+    "Train-only candidates must still receive manual quality checks."
+  ]
+}

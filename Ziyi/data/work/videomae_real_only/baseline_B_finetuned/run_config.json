@@ -1,0 +1,110 @@
+{
+  "mode": "B",
+  "description": "Full VideoMAE fine-tuning",
+  "pretrained_model": "MCG-NJU/videomae-base-finetuned-kinetics",
+  "local_model": "data/models/videomae/kinetics400_base",
+  "data_root": "data/preprocessing/kth_action3_v1",
+  "dataset_report": {
+    "dataset_path": "/media/zee/Data/projects/Generative-AI-class-project/data/preprocessing/kth_action3_v1",
+    "classes": [
+      "walking",
+      "jogging",
+      "running"
+    ],
+    "label2id": {
+      "walking": 0,
+      "jogging": 1,
+      "running": 2
+    },
+    "frames_per_clip": 16,
+    "clips_by_split": {
+      "train": 384,
+      "val": 384,
+      "test": 432
+    },
+    "clips_by_split_and_class": {
+      "train": {
+        "jogging": 128,
+        "running": 128,
+        "walking": 128
+      },
+      "val": {
+        "jogging": 128,
+        "running": 128,
+        "walking": 128
+      },
+      "test": {
+        "jogging": 144,
+        "running": 144,
+        "walking": 144
+      }
+    },
+    "persons_by_split": {
+      "train": [
+        "person11",
+        "person12",
+        "person13",
+        "person14",
+        "person15",
+        "person16",
+        "person17",
+        "person18"
+      ],
+      "val": [
+        "person01",
+        "person04",
+        "person19",
+        "person20",
+        "person21",
+        "person23",
+        "person24",
+        "person25"
+      ],
+      "test": [
+        "person02",
+        "person03",
+        "person05",
+        "person06",
+        "person07",
+        "person08",
+        "person09",
+        "person10",
+        "person22"
+      ]
+    },
+    "person_leakage": {
+      "train_vs_val": [],
+      "train_vs_test": [],
+      "val_vs_test": []
+    },
+    "checked_exactly_16_frames": true
+  },
+  "train_clips": 384,
+  "val_clips": 384,
+  "classes": [
+    "walking",
+    "jogging",
+    "running"
+  ],
+  "label2id": {
+    "walking": 0,
+    "jogging": 1,
+    "running": 2
+  },
+  "frames_per_clip": 16,
+  "preprocessing": "Aspect-preserving 224x224 black letterbox; HF pretrained normalization; no random augmentations",
+  "batch_size": 4,
+  "accumulation_steps": 1,
+  "epochs_requested": 10,
+  "learning_rate": 2e-05,
+  "weight_decay": 0.05,
+  "patience": 4,
+  "seed": 42,
+  "torch_version": "2.11.0+cu128",
+  "device": "cuda",
+  "mixed_precision": "bf16",
+  "trainable_parameters": 86229507,
+  "total_parameters": 86229507,
+  "smoke_test": false,
+  "test_used_during_training": false
+}

@@ -1,0 +1,4 @@
+split,jogging,running,walking,persons
+train,128,202,232,15
+val,32,54,64,4
+test,52,82,96,6

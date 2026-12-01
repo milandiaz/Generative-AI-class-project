@@ -1,0 +1,537 @@
+{
+  "classes": [
+    "jogging",
+    "running",
+    "walking"
+  ],
+  "main": [
+    {
+      "condition": "A_real",
+      "seeds": 3,
+      "acc_mean": 0.9203,
+      "acc_sd": 0.002,
+      "macro_f1_mean": 0.9082,
+      "macro_f1_sd": 0.0036,
+      "n_real": 562,
+      "n_synthetic": 0,
+      "best_val_acc_mean": 0.8689,
+      "train_min_mean": 2.9417,
+      "acc_ci95": [
+        0.8495,
+        0.9754
+      ]
+    },
+    {
+      "condition": "B_conv",
+      "seeds": 3,
+      "acc_mean": 0.9348,
+      "acc_sd": 0.0106,
+      "macro_f1_mean": 0.9238,
+      "macro_f1_sd": 0.0143,
+      "n_real": 562,
+      "n_synthetic": 0,
+      "best_val_acc_mean": 0.8711,
+      "train_min_mean": 312.1489,
+      "acc_ci95": [
+        0.8669,
+        0.9852
+      ]
+    },
+    {
+      "condition": "C_gen",
+      "seeds": 3,
+      "acc_mean": 0.8884,
+      "acc_sd": 0.0753,
+      "macro_f1_mean": 0.858,
+      "macro_f1_sd": 0.1077,
+      "n_real": 562,
+      "n_synthetic": 218,
+      "best_val_acc_mean": 0.8556,
+      "train_min_mean": 3.0289,
+      "acc_ci95": [
+        0.834,
+        0.9373
+      ]
+    }
+  ],
+  "per_seed": [
+    {
+      "run": "A_real",
+      "seed": 0,
+      "test_acc": 0.9173913043478261,
+      "best_val": 0.8733333333333333,
+      "best_step": 300
+    },
+    {
+      "run": "A_real",
+      "seed": 1,
+      "test_acc": 0.9217391304347826,
+      "best_val": 0.86,
+      "best_step": 300
+    },
+    {
+      "run": "A_real",
+      "seed": 2,
+      "test_acc": 0.9217391304347826,
+      "best_val": 0.8733333333333333,
+      "best_step": 300
+    },
+    {
+      "run": "B_conv",
+      "seed": 0,
+      "test_acc": 0.9217391304347826,
+      "best_val": 0.8933333333333333,
+      "best_step": 300
+    },
+    {
+      "run": "B_conv",
+      "seed": 1,
+      "test_acc": 0.9478260869565217,
+      "best_val": 0.8733333333333333,
+      "best_step": 350
+    },
+    {
+      "run": "B_conv",
+      "seed": 2,
+      "test_acc": 0.9347826086956522,
+      "best_val": 0.8466666666666667,
+      "best_step": 300
+    },
+    {
+      "run": "C_gen",
+      "seed": 0,
+      "test_acc": 0.9304347826086956,
+      "best_val": 0.8533333333333334,
+      "best_step": 250
+    },
+    {
+      "run": "C_gen",
+      "seed": 1,
+      "test_acc": 0.9521739130434783,
+      "best_val": 0.86,
+      "best_step": 400
+    },
+    {
+      "run": "C_gen",
+      "seed": 2,
+      "test_acc": 0.782608695652174,
+      "best_val": 0.8533333333333334,
+      "best_step": 150
+    }
+  ],
+  "differences": {
+    "C_gen - A_real": {
+      "mean": -0.0314,
+      "ci95": [
+        -0.0579,
+        -0.0015
+      ],
+      "share_above_zero": 0.017,
+      "significant": true
+    },
+    "C_gen - B_conv": {
+      "mean": -0.0461,
+      "ci95": [
+        -0.0599,
+        -0.0289
+      ],
+      "share_above_zero": 0.0,
+      "significant": true
+    },
+    "B_conv - A_real": {
+      "mean": 0.0147,
+      "ci95": [
+        -0.0015,
+        0.0357
+      ],
+      "share_above_zero": 0.947,
+      "significant": false
+    }
+  },
+  "per_class": [
+    {
+      "condition": "A_real",
+      "action": "jogging",
+      "precision": 0.96,
+      "recall": 0.7692,
+      "f1": 0.8541,
+      "support_per_seed": 52
+    },
+    {
+      "condition": "A_real",
+      "action": "running",
+      "precision": 0.8478,
+      "recall": 0.9512,
+      "f1": 0.8966,
+      "support_per_seed": 82
+    },
+    {
+      "condition": "A_real",
+      "action": "walking",
+      "precision": 0.9723,
+      "recall": 0.9757,
+      "f1": 0.974,
+      "support_per_seed": 96
+    },
+    {
+      "condition": "B_conv",
+      "action": "jogging",
+      "precision": 0.9545,
+      "recall": 0.8077,
+      "f1": 0.875,
+      "support_per_seed": 52
+    },
+    {
+      "condition": "B_conv",
+      "action": "running",
+      "precision": 0.8931,
+      "recall": 0.9512,
+      "f1": 0.9213,
+      "support_per_seed": 82
+    },
+    {
+      "condition": "B_conv",
+      "action": "walking",
+      "precision": 0.9628,
+      "recall": 0.9896,
+      "f1": 0.976,
+      "support_per_seed": 96
+    },
+    {
+      "condition": "C_gen",
+      "action": "jogging",
+      "precision": 0.8425,
+      "recall": 0.6859,
+      "f1": 0.7562,
+      "support_per_seed": 52
+    },
+    {
+      "condition": "C_gen",
+      "action": "running",
+      "precision": 0.8273,
+      "recall": 0.935,
+      "f1": 0.8779,
+      "support_per_seed": 82
+    },
+    {
+      "condition": "C_gen",
+      "action": "walking",
+      "precision": 0.9684,
+      "recall": 0.9583,
+      "f1": 0.9634,
+      "support_per_seed": 96
+    }
+  ],
+  "confusion": {
+    "A_real": [
+      [
+        120,
+        36,
+        0
+      ],
+      [
+        4,
+        234,
+        8
+      ],
+      [
+        1,
+        6,
+        281
+      ]
+    ],
+    "B_conv": [
+      [
+        126,
+        28,
+        2
+      ],
+      [
+        3,
+        234,
+        9
+      ],
+      [
+        3,
+        0,
+        285
+      ]
+    ],
+    "C_gen": [
+      [
+        107,
+        46,
+        3
+      ],
+      [
+        10,
+        230,
+        6
+      ],
+      [
+        10,
+        2,
+        276
+      ]
+    ]
+  },
+  "per_scenario": [
+    {
+      "condition": "A_real",
+      "scenario": "d1",
+      "acc": 0.9321,
+      "clips_per_seed": 54
+    },
+    {
+      "condition": "A_real",
+      "scenario": "d2",
+      "acc": 0.9222,
+      "clips_per_seed": 60
+    },
+    {
+      "condition": "A_real",
+      "scenario": "d3",
+      "acc": 0.8526,
+      "clips_per_seed": 52
+    },
+    {
+      "condition": "A_real",
+      "scenario": "d4",
+      "acc": 0.9635,
+      "clips_per_seed": 64
+    },
+    {
+      "condition": "B_conv",
+      "scenario": "d1",
+      "acc": 0.9506,
+      "clips_per_seed": 54
+    },
+    {
+      "condition": "B_conv",
+      "scenario": "d2",
+      "acc": 0.9222,
+      "clips_per_seed": 60
+    },
+    {
+      "condition": "B_conv",
+      "scenario": "d3",
+      "acc": 0.9231,
+      "clips_per_seed": 52
+    },
+    {
+      "condition": "B_conv",
+      "scenario": "d4",
+      "acc": 0.9427,
+      "clips_per_seed": 64
+    },
+    {
+      "condition": "C_gen",
+      "scenario": "d1",
+      "acc": 0.9012,
+      "clips_per_seed": 54
+    },
+    {
+      "condition": "C_gen",
+      "scenario": "d2",
+      "acc": 0.8778,
+      "clips_per_seed": 60
+    },
+    {
+      "condition": "C_gen",
+      "scenario": "d3",
+      "acc": 0.8526,
+      "clips_per_seed": 52
+    },
+    {
+      "condition": "C_gen",
+      "scenario": "d4",
+      "acc": 0.9167,
+      "clips_per_seed": 64
+    }
+  ],
+  "ablations_seed0": [
+    {
+      "run": "A_real",
+      "condition": "A_real",
+      "n_synthetic": 0,
+      "synthetic_ratio": 0.0,
+      "use_qc": true,
+      "test_acc": 0.9174,
+      "macro_f1": 0.9031,
+      "best_val_acc": 0.8733
+    },
+    {
+      "run": "B_conv",
+      "condition": "B_conv",
+      "n_synthetic": 0,
+      "synthetic_ratio": 0.0,
+      "use_qc": true,
+      "test_acc": 0.9217,
+      "macro_f1": 0.9066,
+      "best_val_acc": 0.8933
+    },
+    {
+      "run": "C_gen",
+      "condition": "C_gen",
+      "n_synthetic": 218,
+      "synthetic_ratio": 0.388,
+      "use_qc": true,
+      "test_acc": 0.9304,
+      "macro_f1": 0.9196,
+      "best_val_acc": 0.8533
+    }
+  ],
+  "generation": {
+    "animatediff": {
+      "clips": 300,
+      "sec_per_clip": 21.2,
+      "peak_vram_gb": 7.52,
+      "conditioning_scale": 1.0,
+      "pass_pose": 0.797,
+      "pass_flow": 0.977,
+      "pass_clip": 0.94,
+      "accepted": 0.727,
+      "accepted_per_class": {
+        "jogging": 81,
+        "walking": 71,
+        "running": 66
+      },
+      "median_dtw": 0.825,
+      "mean_clip_score": 0.0523
+    },
+    "animatediff_lcmsmoke": {
+      "clips": 3,
+      "sec_per_clip": 25.6,
+      "peak_vram_gb": 7.52,
+      "conditioning_scale": 1.0
+    },
+    "animatediff_smoke": {
+      "clips": 3,
+      "sec_per_clip": 63.0,
+      "peak_vram_gb": 6.88,
+      "conditioning_scale": 1.0
+    }
+  },
+  "qc_thresholds": {
+    "per_class": {
+      "jogging": {
+        "dtw_max": 0.9913290528690113,
+        "clip_min": 0.017629291862249378,
+        "real_clip_mean": 0.054716506507247686,
+        "real_pair_dtw_median": 0.9913290528690113
+      },
+      "running": {
+        "dtw_max": 1.4193432368338108,
+        "clip_min": 0.01552504301071167,
+        "real_clip_mean": 0.05182719894564978,
+        "real_pair_dtw_median": 1.4193432368338108
+      },
+      "walking": {
+        "dtw_max": 0.9630502551380131,
+        "clip_min": 0.017745166271924972,
+        "real_clip_mean": 0.056040056563656904,
+        "real_pair_dtw_median": 0.9630502551380131
+      }
+    },
+    "flow_spike_max": 6.545726342201227,
+    "flicker_max": 6.062287499999998,
+    "min_pose_rate": 0.5
+  },
+  "latency": {
+    "cuda": {
+      "ms_mean": 15.1,
+      "ms_sd": 1.0
+    },
+    "cpu": {
+      "ms_mean": 409.9,
+      "ms_sd": 31.9
+    },
+    "params_millions": 21.9
+  },
+  "dataset": {
+    "classes": [
+      "jogging",
+      "running",
+      "walking"
+    ],
+    "folder_video_counts": {
+      "boxing": 1,
+      "handwaving": 1,
+      "jogging": 53,
+      "running": 100,
+      "walking": 98
+    },
+    "videos_used": 241,
+    "clips": 942,
+    "persons_per_split": {
+      "train": [
+        "p04",
+        "p06",
+        "p07",
+        "p08",
+        "p09",
+        "p10",
+        "p11",
+        "p13",
+        "p14",
+        "p15",
+        "p18",
+        "p19",
+        "p20",
+        "p21",
+        "p23"
+      ],
+      "val": [
+        "p01",
+        "p02",
+        "p17",
+        "p24"
+      ],
+      "test": [
+        "p03",
+        "p05",
+        "p12",
+        "p16",
+        "p22",
+        "p25"
+      ]
+    },
+    "video_seconds": {
+      "jogging": {
+        "mean": 17.0,
+        "min": 12.1,
+        "max": 26.4
+      },
+      "running": {
+        "mean": 15.6,
+        "min": 8.2,
+        "max": 59.7
+      },
+      "walking": {
+        "mean": 26.2,
+        "min": 15.8,
+        "max": 44.8
+      }
+    },
+    "scenario_clips": {
+      "test": {
+        "d1": 54,
+        "d2": 60,
+        "d3": 52,
+        "d4": 64
+      },
+      "train": {
+        "d1": 127,
+        "d2": 148,
+        "d3": 135,
+        "d4": 152
+      },
+      "val": {
+        "d1": 35,
+        "d2": 40,
+        "d3": 35,
+        "d4": 40
+      }
+    }
+  }
+}

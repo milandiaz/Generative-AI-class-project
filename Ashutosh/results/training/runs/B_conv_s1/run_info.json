@@ -1,0 +1,66 @@
+{
+  "run": "B_conv",
+  "condition": "B_conv",
+  "seed": 1,
+  "n_real": 562,
+  "n_synthetic": 0,
+  "synthetic_ratio_actual": 0.0,
+  "use_qc": true,
+  "synthetic_set": "animatediff",
+  "train_scenarios": null,
+  "steps": 400,
+  "batch_size": 8,
+  "lr": 5e-05,
+  "best_step": 350,
+  "best_val_acc": 0.8733333333333333,
+  "test_acc": 0.9478260869565217,
+  "train_seconds": 181.7,
+  "peak_vram_gb": 2.94,
+  "curve": [
+    {
+      "step": 50,
+      "loss": 1.0983,
+      "val_acc": 0.7267
+    },
+    {
+      "step": 100,
+      "loss": 0.4428,
+      "val_acc": 0.72
+    },
+    {
+      "step": 150,
+      "loss": 0.558,
+      "val_acc": 0.74
+    },
+    {
+      "step": 200,
+      "loss": 0.3975,
+      "val_acc": 0.84
+    },
+    {
+      "step": 250,
+      "loss": 0.1405,
+      "val_acc": 0.7867
+    },
+    {
+      "step": 300,
+      "loss": 0.191,
+      "val_acc": 0.8533
+    },
+    {
+      "step": 350,
+      "loss": 0.34,
+      "val_acc": 0.8733
+    },
+    {
+      "step": 400,
+      "loss": 0.1018,
+      "val_acc": 0.8667
+    }
+  ],
+  "classes": [
+    "jogging",
+    "running",
+    "walking"
+  ]
+}

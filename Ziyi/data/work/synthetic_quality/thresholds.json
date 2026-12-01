@@ -1,0 +1,26 @@
+{
+  "method": "per-action p10/p90; requires >=15 usable videos",
+  "actions": {
+    "jogging": {
+      "num_videos": 100,
+      "leg_coverage_p10": 0.7697916666666667,
+      "torso_coverage_p10": 0.8734375,
+      "motion_p95_p90": 0.306461612621557,
+      "bone_cv_p90": 0.11382753686195404
+    },
+    "running": {
+      "num_videos": 88,
+      "leg_coverage_p10": 0.6875,
+      "torso_coverage_p10": 0.75,
+      "motion_p95_p90": 0.49811521148644977,
+      "bone_cv_p90": 0.1611849847120781
+    },
+    "walking": {
+      "num_videos": 52,
+      "leg_coverage_p10": 0.78125,
+      "torso_coverage_p10": 0.8125,
+      "motion_p95_p90": 0.34627386773143193,
+      "bone_cv_p90": 0.09211322101987567
+    }
+  }
+}

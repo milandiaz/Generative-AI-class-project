@@ -1,0 +1,66 @@
+{
+  "best_epoch": 3,
+  "validation": {
+    "num_clips": 384,
+    "accuracy": 0.8489583333333334,
+    "macro_f1": 0.8495503917378917,
+    "confusion_matrix_labels": [
+      "walking",
+      "jogging",
+      "running"
+    ],
+    "confusion_matrix": [
+      [
+        119,
+        9,
+        0
+      ],
+      [
+        5,
+        99,
+        24
+      ],
+      [
+        0,
+        20,
+        108
+      ]
+    ],
+    "classification_report": {
+      "walking": {
+        "precision": 0.9596774193548387,
+        "recall": 0.9296875,
+        "f1-score": 0.9444444444444444,
+        "support": 128.0
+      },
+      "jogging": {
+        "precision": 0.7734375,
+        "recall": 0.7734375,
+        "f1-score": 0.7734375,
+        "support": 128.0
+      },
+      "running": {
+        "precision": 0.8181818181818182,
+        "recall": 0.84375,
+        "f1-score": 0.8307692307692308,
+        "support": 128.0
+      },
+      "accuracy": 0.8489583333333334,
+      "macro avg": {
+        "precision": 0.8504322458455523,
+        "recall": 0.8489583333333334,
+        "f1-score": 0.8495503917378917,
+        "support": 384.0
+      },
+      "weighted avg": {
+        "precision": 0.8504322458455523,
+        "recall": 0.8489583333333334,
+        "f1-score": 0.8495503917378917,
+        "support": 384.0
+      }
+    },
+    "loss": 0.41907272685784847
+  },
+  "selection_metric": "macro_f1, tie-breaker accuracy",
+  "test_used": false
+}
