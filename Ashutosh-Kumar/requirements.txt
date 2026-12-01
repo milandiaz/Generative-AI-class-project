@@ -1,0 +1,25 @@
+# Ashutosh – SynthMotion (pose extraction + pose-conditioned video generation)
+# Python 3.11. Install the CUDA build of PyTorch first (RTX 50-series GPUs need cu128):
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu128
+# Tested with torch 2.11.0+cu128 and torchvision 0.26.0+cu128 on an RTX 5060 Laptop GPU (8 GB).
+
+# Video generation (generate_videos.py)
+diffusers==0.42.0
+transformers==5.20.2
+accelerate==1.15.0
+peft==0.21.2
+huggingface_hub==2.3.0
+safetensors==0.8.0
+
+# Pose extraction and pose check (extract_pose.py, evaluate.py)
+mediapipe==1.1.1
+opencv-python==5.0.0.93
+imageio[ffmpeg]==2.38.1
+
+# Data, statistics and figures
+numpy==2.4.6
+pandas==3.1.0
+scipy==1.17.1
+matplotlib==3.11.2
+pyyaml==6.0.3
+tqdm==4.70.1
