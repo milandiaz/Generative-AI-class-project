@@ -1,5 +1,0 @@
-action,training_clips,mean_rate,median_rate,every_frame,no_frame,eligible,sources_used
-walking,232,0.8566,1.0,130,11,187,100
-jogging,128,0.8294,0.9444,48,6,103,100
-running,202,0.7186,0.7778,22,6,107,100
-all,562,0.8008,0.8889,200,23,397,300

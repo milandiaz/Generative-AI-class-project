@@ -1,4 +1,0 @@
-run,condition,n_synthetic,synthetic_ratio,use_qc,test_acc,macro_f1,best_val_acc
-A_real,A_real,0,0.0,True,0.9174,0.9031,0.8733
-B_conv,B_conv,0,0.0,True,0.9217,0.9066,0.8933
-C_gen,C_gen,218,0.388,True,0.9304,0.9196,0.8533
